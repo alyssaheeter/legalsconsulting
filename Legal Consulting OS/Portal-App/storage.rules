@@ -1,0 +1,18 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // Read-only access to global templates
+    match /templates/{allPaths=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Client isolated prefix
+    match /clients/{clientId}/{allPaths=**} {
+      // Allow read/write if the user's ID matches the requested path prefix
+      allow read, write: if request.auth != null && request.auth.uid == clientId;
+    }
+    
+  }
+}

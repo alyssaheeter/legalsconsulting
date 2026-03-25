@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Client isolation rules
+    match /clients/{clientId} {
+      // Clients can read their own root document
+      allow read: if request.auth != null && request.auth.uid == clientId;
+      // Note: writes are restricted to backend Cloud Run or Operator only
+      allow write: if false; 
+    }
+    
+    match /clients/{clientId}/{document=**} {
+      // Clients can read and write to subcollections within their root
+      allow read, write: if request.auth != null && request.auth.uid == clientId;
+    }
+  }
+}
