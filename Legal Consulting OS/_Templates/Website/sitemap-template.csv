@@ -1,0 +1,7 @@
+Page Type,Page Name,URL Slug,Priority,Target Keyword,Status
+Hub,Home,/,1,[FILL-IN],Drafting
+Hub,About,/about,2,[FILL-IN],Not Started
+Hub,Contact,/contact,2,[FILL-IN],Not Started
+Practice Area,[FILL-IN: PA 1],/[FILL-IN],1,[FILL-IN],Not Started
+Practice Area,[FILL-IN: PA 2],/[FILL-IN],2,[FILL-IN],Not Started
+Legal,Disclaimer,/disclaimer,3,N/A,Pending Review

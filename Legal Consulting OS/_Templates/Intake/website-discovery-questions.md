@@ -1,0 +1,18 @@
+# Website & Marketing Discovery (Tally Configuration)
+
+1. **Current website URL (if any):** [URL]
+2. **Current Platform:** [Dropdown: Squarespace / WP / Wix / GoDaddy / Other / None]
+3. **Ranked Practice Areas (by revenue/priority):** [Long Text]
+4. **Most Prominent Practice Area:** [Short Text]
+5. **Ideal Client Description (Top 2 Practice Areas):** [Long Text]
+6. **Where do current clients come from? (%)** [Long Text]
+7. **What do clients typically search for online when looking for you?** [Long Text]
+8. **#1 Feeling visitors should have on your site:** [Short Text]
+9. **Do you have/want a blog?** [Radio]
+10. **Active Social Platforms:** [Checkboxes]
+11. **How do leads currently contact you?** [Short Text]
+12. **Want practice-area-specific intake forms?** [Radio]
+13. **Online scheduling desired?** [Radio]
+14. **Name 3 local competitors:** [Short Text]
+15. **Registered Domain Name:** [Short Text]
+16. **Google Business Profile Claimed?** [Radio]
