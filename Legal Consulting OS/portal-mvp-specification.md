@@ -63,7 +63,7 @@ Cloud Run hosts a single Express API.
 
 ## 7. Environment Variables
 Cloud Run requires the following environment variables (stored in GCP Secret Manager):
-- `GCP_PROJECT_ID`: e.g. `legal-consulting-os`
+- `GCP_PROJECT_ID`: e.g. `legal-consulting-491305`
 - `FIRESTORE_DATABASE`: `(default)`
 - `CLOUD_STORAGE_BUCKET`: `legal-consulting-assets`
 - `VERTEX_AI_REGION`: `us-central1`
@@ -78,7 +78,7 @@ Cloud Run requires the following environment variables (stored in GCP Secret Man
 - `secretmanager.googleapis.com`
 - `identitytoolkit.googleapis.com`
 
-**Service Account:** `portal-api@legal-consulting-os.iam.gserviceaccount.com`
+**Service Account:** `portal-api@legal-consulting-491305.iam.gserviceaccount.com`
 **Roles Required:**
 - `roles/datastore.user`
 - `roles/storage.objectAdmin`
@@ -118,4 +118,4 @@ Cloud Run requires the following environment variables (stored in GCP Secret Man
 ## 14. [FILL-IN REQUIRED] Decisions
 - **[FILL-IN: FRONTEND_FRAMEWORK]:** (e.g., React, Vue, Vanilla JS) Decision required for the actual UI implementation.
 - **[FILL-IN: OPERATOR_DOMAIN]:** The custom domain to attach to Firebase Hosting (e.g., `portal.yourdomain.com`).
-- **[FILL-IN: GCP_BILLING_ACCOUNT]:** The billing account ID to attach to the `legal-consulting-os` project.
+- **[FILL-IN: GCP_BILLING_ACCOUNT]:** The billing account ID to attach to the `legal-consulting-491305` project.

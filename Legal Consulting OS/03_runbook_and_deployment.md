@@ -38,7 +38,7 @@ Execute the build in these exact stages. Do not begin a Sprint until the previou
 12. Deploy Apps Script for client folder auto-generation.
 
 **(Optional) Sprint 6 & 7: Portal MVP & Vertex AI**
-13. Provision GCP project (`legal-consulting-os`).
+13. Provision GCP project (`legal-consulting-491305`).
 14. Deploy Firestore & Firebase Auth.
 15. Build Cloud Run portal.
 16. Integrate Vertex AI content assist scripts.

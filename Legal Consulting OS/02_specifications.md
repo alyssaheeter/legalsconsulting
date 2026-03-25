@@ -66,8 +66,8 @@ For the Core System to function, store the following config values (either in Sc
 - `TALLY_FORM_IDS`: `[FILL-IN: comma-separated list]`
 
 **Scaled Architecture Variables (If deploying Portal):**
-- `GCP_PROJECT_ID`: `legal-consulting-os`
-- `FIREBASE_PROJECT_ID`: `legal-consulting-os`
+- `GCP_PROJECT_ID`: `legal-consulting-491305`
+- `FIREBASE_PROJECT_ID`: `legal-consulting-491305`
 - `FIRESTORE_DATABASE`: `(default)`
 - `CLOUD_RUN_REGION`: `us-central1`
 - `VERTEX_AI_REGION`: `us-central1`
